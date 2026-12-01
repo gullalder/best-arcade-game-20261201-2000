@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070e19">
+<title>NEON DRIFT — Ride the breach</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="cabinet">
+<header class="masthead"><a class="wordmark" href="./index.html" aria-label="Neon Drift home"><i>↗</i> NEON<span>DRIFT</span></a><div class="edition">INDEPENDENT ARCADE SYSTEMS <b>/</b> VOL. 01</div><button id="sound" class="small" aria-pressed="false">SOUND OFF</button></header>
+<section class="hud" aria-label="Flight telemetry">
+<div class="score-block"><label>SCORE</label><strong id="score">000000</strong></div>
+<div class="chain"><label>CORE CHAIN</label><strong id="combo">×1</strong><div class="meter"><i id="combo-bar"></i></div></div>
+<div class="wave-block"><label>SECTOR</label><strong id="wave">01 <small>/ THE BREACH</small></strong></div>
+<div class="hull-block"><label>HULL INTEGRITY</label><strong id="hull">▰ ▰ ▰</strong></div>
+<button id="pause" class="small" aria-label="Pause game">Ⅱ <span>PAUSE</span></button>
+</section>
+<section class="stage" id="stage" aria-label="Neon Drift arcade arena">
+<canvas id="game" width="1120" height="580" aria-label="Use arrows or WASD to steer, collect mint cores, dodge coral debris."></canvas>
+<div class="arena-label"><span><i></i> LIVE FEED</span><span id="effect">DRIFT ENGINE ONLINE</span></div>
+<div id="title-screen" class="overlay title-screen">
+<div class="title-copy"><p class="eyebrow">ONE SHIP. NO BRAKES.</p><h1>NEON<br><em>DRIFT</em><span class="title-dot">.</span></h1><p class="intro">Ride the breach.<br>Stay close to danger. Leave with everything.</p><button id="start" class="primary">IGNITE ENGINE <span>↗</span></button><p class="key-hint">PRESS ENTER TO LAUNCH</p></div>
+<div class="flight-manual"><p class="eyebrow">FLIGHT MANUAL <span>01—04</span></p><div><b class="symbol mint">◇</b><p><strong>CHASE THE CORES</strong><span>Chain energy to build your multiplier.</span></p></div><div><b class="symbol coral">✧</b><p><strong>FLIRT WITH DANGER</strong><span>Skim debris for a +75 near-miss bonus.</span></p></div><div><b class="symbol blue">⬡</b><p><strong>TURN THE ODDS</strong><span>Blue shields absorb one hit. Gold slows time.</span></p></div><div class="manual-controls"><kbd>W A S D</kbd><span>or</span><kbd>↑ ← ↓ →</kbd><span>to drift</span></div><p class="pointer-tip">Mouse / touch: drag to steer · P to pause</p></div>
+</div>
+<div id="pause-screen" class="overlay centered" hidden><p class="eyebrow">SIGNAL HELD</p><h2>TAKE A BREATH.</h2><p>The breach can wait.</p><button id="resume" class="primary">RESUME FLIGHT <span>↗</span></button><p class="key-hint">P / ESC TO RESUME</p></div>
+<div id="end-screen" class="overlay centered" hidden><p class="eyebrow coral">FLIGHT RECORDER / SIGNAL LOST</p><h2>END OF THE<br><em>DRIFT.</em></h2><div class="results"><div><label>FINAL SCORE</label><strong id="final-score">0</strong></div><div><label>PERSONAL BEST</label><strong id="best-score">0</strong></div><div><label>SECTORS REACHED</label><strong id="final-wave">01</strong></div></div><p id="end-message">Every close call is a new way through.</p><button id="restart" class="primary">ONE MORE RUN <span>↗</span></button><p class="key-hint">ENTER TO RESTART</p></div>
+</section>
+<footer><div><span class="status-dot"></span><b id="status">AWAITING PILOT</b><span class="footer-divider">/</span><span id="best">BEST 000000</span></div><div class="legend"><span class="mint">◇ CORE</span><span class="coral">✧ DEBRIS</span><span class="blue">⬡ SHIELD</span><span class="gold">◷ SLOW</span></div><div class="footer-controls">MOVE <kbd>WASD</kbd> <span>·</span> PAUSE <kbd>P</kbd></div></footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
